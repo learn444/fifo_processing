@@ -1,0 +1,6 @@
+id,value,category,priority,timestamp,metadata
+point_00001,1,category_1,low,1756824502.8179502,Generated point 1
+point_00002,2,category_2,medium,1756824502.8179502,Generated point 2
+point_00003,3,category_3,high,1756824502.8179502,Generated point 3
+point_00004,4,category_2,low,1756824502.8179502,Generated point 4
+point_00005,5,category_1,high,1756824502.8179502,Generated point 5
